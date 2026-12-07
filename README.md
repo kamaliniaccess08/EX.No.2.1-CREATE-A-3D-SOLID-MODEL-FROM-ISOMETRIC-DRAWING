@@ -12,60 +12,42 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
- ### STEP-1:  Start the sketch command
+Step 1: Creating a New Sketch 
+1. Open Autodesk Fusion 360 and create a new design file. 2. Select the Create Sketch option to begin the modelling process. 3. Choose the Top Plane as the sketching surface. 
 
-   Select Sketch > Create Sketch.
+Step 2: Constructing the Main Profile 
+1. Draw a straight line with a length of 40 mm.
 
- ### STEP-2:  Select the Sketch Plane
+2. At both endpoints, create connecting lines with a length of 52 mm. 3. Draw additional lines of 11 mm at the ends of the connecting lines. 4. Join the remaining endpoints using a line of 41 mm and close the profile with an 18 mm connecting line. 
+5. Alternatively, construct the same profile using rectangles with dimensions of 41 mm × 11 mm, 40 mm × 11 mm and 41 mm × 11 mm. 6. Complete the sketch and use the Extrude command to extend the profile by 32 mm. 
 
-   Select the Front (XZ) Plane
+Step 3: Applying the Fillet Feature 
+1. Select the Modify menu and choose the Fillet option. 
 
-### STEP-3: Create a Rectangle 
+2. Pick the two required edges of the extruded component. 3. Set the fillet radius to 16 mm. 
+4. Confirm the operation to obtain the rounded edges. step 4: Creating the Front Circular Hole 
+1. Change the model orientation to Front View.
 
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
+2. Start a new sketch on the front face of the component. 3. Draw a circle with a diameter of 16 mm at the centre of the face. 
 
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
+4. Finish the sketch and use the Extrude command in the inward direction to create a hole. 
 
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
+Step 5: Creating the Side Circular Feature 
+1. Select the Left View of the component. 
+2. Start a new sketch on the left-side face. 
+3. Draw a circle at the centre of the 18 mm diameter plane. 4. Complete the sketch and select the Extrude command. 5. Extrude the circular profile by 18 mm.
 
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
+Step 6: Completing the 3D Model 
+1. Inspect the overall shape and verify the circular features. 2. Check the filleted edges and extruded portions. 
+3. Save the completed 3D design. 
 
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+Step 7: Creating the Technical Drawing 
+1. Switch to the Drawing workspace from the completed 3D model. 2. Select the ISO standard for the drawing sheet.
+3. Place the required isometric view. 
+Step 8: Generating Projected Views 
+1. Select the Projected View option from the drawing toolbar. 2. Generate the Front View, Right View and Top View. 3. Arrange the views properly on the drawing sheet. 
+Step 9: Adding Dimensions 
+1. Apply Linear Dimensions to indicate the overall lengths and widths. 
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
